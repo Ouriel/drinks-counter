@@ -114,6 +114,7 @@ Before you call work done, `lint`, `build` and `test` must all be green: CI runs
 - Dependabot updates auto-merge once `ci` is green, except packages that match the repo variable `AUTOMERGE_MANUAL`. One match keeps a whole grouped PR manual; with the variable unset, majors stay manual. Never use "bypass rules" on a Dependabot PR, and never close a red one by hand (Dependabot may skip that version).
 - Never resolve a `package-lock.json` conflict by hand: rerun the npm command on a fresh branch from `main`. Never run `npm audit fix --force`. Add no npm `overrides`: HeroUI and its React Aria peers move together in one PR (the `heroui` group).
 - `@types/node` follows the Vercel Node major (24). TypeScript majors wait until typescript-eslint supports them. Mention any new dependency before adding it.
+- The app is under the PolyForm Noncommercial License (`LICENSE.md`, SPDX `PolyForm-Noncommercial-1.0.0` in `package.json`). A new dependency needs a permissive license (MIT, ISC, BSD, Apache-2.0 and the like): GPL or AGPL code can't ship under noncommercial terms. Change both repos' license together (Sync with PupPace).
 
 ### External services
 
