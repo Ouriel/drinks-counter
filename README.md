@@ -143,6 +143,10 @@ Engineering rules for contributors and coding agents live in [`AGENTS.md`](AGENT
 | `ADMIN_SECRET`                 | Protects the admin API; the `/admin` page asks for it                                        |
 | `CRON_SECRET`                  | Protects the cleanup cron; Vercel sends it automatically                                     |
 
+## Contributing
+
+Bug reports, ideas and pull requests are welcome: [CONTRIBUTING.md](CONTRIBUTING.md) explains how to set up, test and open a pull request. Report security problems privately ([SECURITY.md](SECURITY.md)). Everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## License
 
-GPL-3.0
+The source is public under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You may use, change and share it for any noncommercial purpose: personal use, hobby projects, study, charities and schools. Commercial use needs the author's written permission: [open an issue](https://github.com/Ouriel/drinks-counter/issues/new/choose) to ask.

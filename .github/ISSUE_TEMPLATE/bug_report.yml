@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in the app doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: A security problem? Don't file it here, see [SECURITY.md](https://github.com/Ouriel/drinks-counter/blob/main/SECURITY.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start an evening at …
+        2. Tap …
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone, browser and language
+      placeholder: iPhone 15, Safari, installed as an app, French
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Where it happened, e.g. the summary page. Don't paste a session or table link, anyone with it can join.
